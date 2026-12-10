@@ -6,7 +6,7 @@ Este repositorio ha sido creado en pareja para la **Tarea 2.4** y recoge la orga
 <img width="252" height="200" alt="imagen" src="https://github.com/user-attachments/assets/014e190d-e646-48ec-8f69-e06481d149cc" />
 
 
-## Módulos (1.º CFS DAM)
+## :book:Módulos (1.º CFS DAM)
 *  [Entorns de Desenvolupament]
 *  [Bases de Dades]
 *  [Llenguatges de marques i sistemes de gestió d'informació]
