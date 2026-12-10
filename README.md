@@ -17,7 +17,7 @@ Este repositorio ha sido creado en pareja para la **Tarea 2.4** y recoge la orga
 ## 👨‍🏫 Docentes
 * **Sergio Laguna Olmo** — *Entorns de Desenvolupament*
 * **Sergio Laguna Olmo** — *Bases de Dades*
-* **Pilar María Perello Pascual ** — *Llenguatges de marques i sistemes de gestió...*
+* **Pilar María Perello Pascual** — *Llenguatges de marques i sistemes de gestió...*
 * **Raúl Martínez Salvador** — *Programació*
 * **Jorge Sánchez Coque** — *Anglès professional GS*
 * **Borja Mantecón Fernández** — *Sistemes informàtics*
