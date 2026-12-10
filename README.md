@@ -1,11 +1,23 @@
 # ies-fausti--barbera-HUGO-JANDRO
-Repositorio para la gestión de ficheros de 1 DAM
+
+Este repositorio ha sido creado en pareja para la **Tarea 2.4** y recoge la organización de los módulos de **1.º CFS DAM**, junto con documentación en **Markdown** y archivos descargados de **Aules**.
 
 ![Logo del IES Doctor Faustí Barberà](https://instituto.edu.gva.es/46000161/wp-content/uploads/sites/227/2021/08/cropped-LOGO_WEB-IES_FAUSTI_BARBERA.png)
 <img width="252" height="200" alt="imagen" src="https://github.com/user-attachments/assets/014e190d-e646-48ec-8f69-e06481d149cc" />
 
 
+## Módulos (1.º CFS DAM)
+*  [Entorns de Desenvolupament]
+*  [Bases de Dades]
+*  [Llenguatges de marques i sistemes de gestió d'informació]
+*  [Programació]
+*  [Anglès professional GS]
+*  [Sistemes informàtics]
 
-## 📚 ¿Qué contiene este repositorio?
-
-
+## 👨‍🏫 Docentes
+* **Sergio Laguna Olmo** — *Entorns de Desenvolupament*
+* **Sergio Laguna Olmo** — *Bases de Dades*
+* **Pilar María Perello Pascual ** — *Llenguatges de marques i sistemes de gestió...*
+* **Raúl Martínez Salvador** — *Programació*
+* **Jorge Sánchez Coque** — *Anglès professional GS*
+* **Borja Mantecón Fernández** — *Sistemes informàtics*
