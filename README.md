@@ -8,12 +8,12 @@ Este repositorio ha sido creado en pareja para la **Tarea 2.4** y recoge la orga
 
 
 ## :book:Módulos (1.º CFS DAM)
-*  [Entorns de Desenvolupament]
-*  [Bases de Dades]
-*  [Llenguatges de marques i sistemes de gestió d'informació]
-*  [Programació]
-*  [Anglès professional GS]
-*  [Sistemes informàtics]
+*  :file_folder:[Entorns de Desenvolupament]
+*  :file_folder:[Bases de Dades]
+*  :file_folder:[Llenguatges de marques i sistemes de gestió d'informació]
+*  :file_folder:[Programació]
+*  :file_folder:[Anglès professional GS]
+*  :file_folder:[Sistemes informàtics]
 
 ## :teacher: Docentes
 * **Sergio Laguna Olmo** — *Entorns de Desenvolupament*
