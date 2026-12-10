@@ -16,9 +16,9 @@ Este repositorio ha sido creado en pareja para la **Tarea 2.4** y recoge la orga
 *  :file_folder:[Sistemes informàtics]
 
 ## :teacher: Docentes
-* **Sergio Laguna Olmo** — *Entorns de Desenvolupament*
-* **Sergio Laguna Olmo** — *Bases de Dades*
-* **Pilar María Perello Pascual** — *Llenguatges de marques i sistemes de gestió...*
-* **Raúl Martínez Salvador** — *Programació*
-* **Jorge Sánchez Coque** — *Anglès professional GS*
-* **Borja Mantecón Fernández** — *Sistemes informàtics*
+* :man_teacher:**Sergio Laguna Olmo** — *Entorns de Desenvolupament*
+* :man_teacher:**Sergio Laguna Olmo** — *Bases de Dades*
+* :woman_teacher:**Pilar María Perello Pascual** — *Llenguatges de marques i sistemes de gestió...*
+* :man_teacher:**Raúl Martínez Salvador** — *Programació*
+* :man_teacher:**Jorge Sánchez Coque** — *Anglès professional GS*
+* :man_teacher:**Borja Mantecón Fernández** — *Sistemes informàtics*
