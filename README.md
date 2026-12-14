@@ -4,7 +4,7 @@ Este repositorio ha sido creado en pareja para la **Tarea 2.4** y recoge la orga
 
 > **Nota:** Este repositorio se irá actualizando durante todo el curso 2026-2027 con las prácticas de Aules.
 
-<img width="252" height="200" alt="Logo IES Doctor Faustí Barberà" src="https://github.com/user-attachments/assets/014e190d-ed46-48ec-8f69-b6d481d149cc"/>
+![Logo IES Doctor Faustí Barberà](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuYzzbo_dXEwId4itB2EV4SCKXmsnGXjsLF03hHBAexz7iZuv8Rlwuflfy&s=10)
 
 ## :book: Módulos (1.º CFS DAM)
 * :file_folder: Entorns de Desenvolupament
