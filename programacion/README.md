@@ -5,7 +5,7 @@
 * **Docente:** Raúl Martínez Salvador
 
 ### :memo: Descripción
-En este módulo se aprenden las bases de la lógica de programación, estructuras de control, programación orientada a objetos (POO), manejo de excepciones y acceso a ficheros.
+En este módulo se aprenden las bases de la lógica de programación, estructuras de control, programación orientada a objetos, manejo de excepciones y acceso a ficheros.
 
 ---
 
