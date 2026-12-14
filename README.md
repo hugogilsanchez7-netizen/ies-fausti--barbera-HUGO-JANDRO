@@ -22,3 +22,7 @@ Este repositorio ha sido creado en pareja para la **Tarea 2.4** y recoge la orga
 * :man_teacher:**Raúl Martínez Salvador** — *Programació*
 * :man_teacher:**Jorge Sánchez Coque** — *Anglès professional GS*
 * :man_teacher:**Borja Mantecón Fernández** — *Sistemes informàtics*
+
+### :busts_in_silhouette: Integrantes del equipo
+* :bust_in_silhouette: [Tu Nombre y Apellidos]
+* :bust_in_silhouette: [Nombre y Apellidos de tu pareja]
